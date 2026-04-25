@@ -1,0 +1,12 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="24" fill="#0a0a0a"/>
+  <!-- Outer frame - targeting brackets -->
+  <path d="M37 55V46C37 42.6863 39.6863 40 43 40H52" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M76 40H85C88.3137 40 91 42.6863 91 46V55" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M91 73V82C91 85.3137 88.3137 88 85 88H76" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M52 88H43C39.6863 88 37 85.3137 37 82V73" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 3D Cube in center -->
+  <path d="M64 49L77.5 56.5V71.5L64 79L50.5 71.5V56.5L64 49Z" stroke="white" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M64 49V64M64 64L50.5 56.5M64 64L77.5 56.5" stroke="white" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M64 64V79" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
